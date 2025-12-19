@@ -1,0 +1,7 @@
+{
+  "name": "RoomBooker Dashboard",
+  "description": "A comprehensive meeting room management dashboard featuring a real-time schedule, smart room booking, and analytics overview.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
